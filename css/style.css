@@ -1,0 +1,23 @@
+main {
+    display: flex;
+    text-align: center;
+}
+
+main > article {
+
+    background-color: lightcoral;
+    flex: 1;
+    order: 2;
+}   
+main > nav {
+    background-color: rgb(86, 178, 32);
+    flex: 1;
+    order: 3;
+    width: 200px;
+}
+main > aside {
+    background-color: rgb(173, 182, 230);
+    flex: 1;
+    order: 2;
+    width: 200px;
+}
